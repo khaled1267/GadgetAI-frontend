@@ -1,36 +1,191 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 AI Smart Gadget Marketplace
 
-## Getting Started
+A production-ready Full Stack Agentic AI application for discovering, managing, and exploring AI-powered smart gadgets. The platform combines modern web technologies with AI-powered recommendations and conversational assistance to provide an intelligent shopping experience.
 
-First, run the development server:
+## 🚀 Live Demo
+
+Frontend: https://gadget-ai-frontend.vercel.app/
+
+Backend API: https://gadget-ai-backend-amber.vercel.app/
+
+---
+
+## ✨ Features
+
+### Core Features
+
+- User Authentication (JWT)
+- Google Social Login
+- Add New Gadgets
+- Manage Gadgets
+- Delete Gadgets
+- Gadget Details Page
+- Search Functionality
+- Advanced Filtering
+- Sorting Options
+- Pagination
+- Responsive Design
+- Custom 404 Page
+
+### AI Features
+
+#### 🤖 AI Chat Assistant
+
+- Context-aware conversations
+- Conversation history
+- Navigation assistance
+- Follow-up reasoning
+
+#### 🎯 AI Smart Recommendation Engine
+
+- Personalized gadget recommendations
+- Context-aware suggestions
+- Category-based recommendations
+- Smart gadget discovery
+
+### Analytics
+
+- Recharts Dashboard
+- Gadget Category Distribution
+- Statistics Cards
+- Real-time Updates
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- TanStack Query
+- Recharts
+- Axios
+
+### Backend
+
+- Node.js
+- Express.js
+- TypeScript
+- MongoDB
+- Mongoose
+- JWT Authentication
+
+### AI Integration
+
+- Gemini AI
+
+---
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+frontend/
+backend/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔐 Authentication
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Email & Password Login
+- User Registration
+- Google OAuth Login
+- Demo Login
+- Protected Routes
+- JWT Authorization
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📱 Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Public Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Home
+- Explore Gadgets
+- Gadget Details
+- About
+- Contact
+- Login
+- Register
 
-## Deploy on Vercel
+### Protected Pages
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Add Gadget
+- Manage Gadgets
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🎯 Assignment Requirements Covered
+
+- Next.js / React
+- TypeScript
+- Tailwind CSS
+- TanStack Query
+- Recharts
+- Express.js
+- MongoDB
+- JWT Authentication
+- Google Login
+- Search
+- Filtering
+- Sorting
+- Pagination
+- AI Chat Assistant
+- AI Smart Recommendation Engine
+- Responsive UI
+
+---
+
+## ⚙️ Installation
+
+### Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+### Backend
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## Environment Variables
+
+### Backend
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_uri
+JWT_SECRET=your_jwt_secret
+GEMINI_API_KEY=your_gemini_api_key
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+```
+
+### Frontend
+
+```env
+NEXT_PUBLIC_API_URL=your_backend_url
+NEXT_PUBLIC_GOOGLE_CLIENT_ID=your_google_client_id
+```
+
+---
+
+## 👨‍💻 Author
+
+**Khaled Khan**
+
+Diploma in Computer Science & Technology
+
+---
+
+## 📄 License
+
+This project was created for the SCIC-13 Agentic AI Assignment.
