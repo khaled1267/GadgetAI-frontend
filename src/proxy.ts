@@ -21,7 +21,7 @@ export function proxy(request: NextRequest) {
   // Redirect users away from login/register if they are already logged in
   const isAuthPath = path === '/login' || path === '/register';
   if (isAuthPath && token) {
-    return NextResponse.redirect(new URL('/explore', request.url));
+    return NextResponse.redirect(new URL('/login', request.url));
   }
 
   return NextResponse.next();

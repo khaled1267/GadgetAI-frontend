@@ -42,11 +42,19 @@ export const useUpdateGadget = () => {
 
 export const useDeleteGadget = () => {
   const queryClient = useQueryClient();
-  
+
   return useMutation({
     mutationFn: (id: string) => deleteGadget(id),
-    onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['gadgets'] });
+    onSuccess: (_, deletedId) => {
+      // Remove the individual gadget from cache immediately
+      queryClient.removeQueries({ queryKey: ['gadgets', deletedId] });
+      // Invalidate and force-refetch all gadget list queries so the table,
+      // statistics cards, and Recharts chart all update without waiting for
+      // the 60-second staleTime to expire.
+      queryClient.invalidateQueries({
+        queryKey: ['gadgets'],
+        refetchType: 'all',
+      });
     },
   });
 };
